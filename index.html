@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta a Santa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Cover Screen -->
+        <div class="envelope" id="envelope">
+            <div class="flap"></div>
+            <div class="envelope-front">
+                <!-- Using the new throne image -->
+                <div class="santa-photo-container">
+                    <img src="santa_throne.png" alt="Santa Claus" class="santa-photo">
+                </div>
+                <div class="address">
+                    <h1>Querido Papi Claus</h1>
+                    <p>EL MEJOR PAPI DEL MUNDO
+                    </p>
+                </div>
+                <button id="open-btn" class="open-btn">Lista de regalo de su niña</button>
+            </div>
+            <div class="envelope-back"></div>
+        </div>
+
+        <!-- Gift Screen (Inside the letter) -->
+        <div class="letter-content" id="letter-content">
+            <div class="paper">
+                <h2>Mis Deseos</h2>
+                <div class="gift-image-container">
+                    <img src="gift_phone.jpg" alt="iPhone 16" class="gift-image">
+                </div>
+                <div class="gift-details">
+                    <h3>Detalles del celular:</h3>
+                    <p>Es un 16 normal en color azul o rosado de 256GB</p>
+
+                    <h3>Cómo puedes obtenerlo:</h3>
+                    <p>Decirle a mi querido tío Mesi que te lo traiga de NY.</p>
+
+                    <h3>Fecha que me gustaría tenerlo:</h3>
+                    <p>25 de diciembre o para día de los reyes pero preferiblemente el 25.</p>
+                </div>
+                <p class="signature">¡Gracias Papi Santa!</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
